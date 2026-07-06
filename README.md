@@ -13,5 +13,5 @@ I'm a Computer Engineering student passionate about building digital solutions a
 
 ### My Tech Stack 🛠️
 - **Languages:** Python, HTML5, CSS3, JavaScript
-- **Tools & Design:** Figma, Canva, WordPress, Microsoft Office**Tuanafdnci/Tuanafdnci** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- **Tools & Design:** Figma, Canva, WordPress.
 
